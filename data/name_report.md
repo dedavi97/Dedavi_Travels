@@ -215,4 +215,4 @@ Places: 190. Fallbacks (original name kept): 0.
 
 ## Trips
 
-All stops of the 7 trips match a pin.
+All stops of the 15 trips match a pin.
